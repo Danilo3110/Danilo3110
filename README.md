@@ -35,6 +35,7 @@
 | --- | --- | --- |
 | [Apartman Breza](https://apartman-breza.vercel.app) ([code](https://github.com/Danilo3110/apartment-booking-app)) | Bilingual apartment website with an inquiry form saved to the database, an admin panel with sign-in and CI | Next.js, TypeScript, Prisma, PostgreSQL |
 | [Oglas Studio](https://oglas-studio.vercel.app) ([code](https://github.com/Danilo3110/listing-assistant)) | Web app that turns phone photos and notes into ready-to-post classified ads, with sales tracking | Next.js, TypeScript, Prisma, PostgreSQL |
+| [Monthly Budget](https://monthly-budget-plan.vercel.app) ([code](https://github.com/Danilo3110/monthly-budget)) | Personal budget app: a monthly plan by category, expenses, a reserve for the unexpected and a savings projection, SR/EN | Next.js, TypeScript, Prisma, PostgreSQL |
 | [CV & Portfolio Studio](https://danilo3110.github.io/cv-portfolio-studio/) | Bilingual presentation site for CV editing and personal portfolio services, prerendered for SEO | React, TypeScript, Vite |
 | [Frontend Interview Lab](https://danilo3110.github.io/frontend-interview-lab-app/) | Interview-prep PWA: 200 questions in 16 topics, explanations and spaced review, SR/EN | React, TypeScript, PWA |
 | [Tahos LAT](https://danilo3110.github.io/tahos-app/) | Fleet compliance app: inspection, tachograph and licence deadlines with alarms, reports and chat; live demo with sample data | React, Material UI, Redux Saga |
@@ -42,7 +43,6 @@
 | [Rental admin dashboard](https://github.com/Danilo3110/rental-admin-dashboard) | Admin dashboard for holiday rentals: KPIs, charts, filterable reservations, booking form | React, Redux Toolkit, MUI, Chart.js |
 | [Apartment landing page](https://github.com/Danilo3110/apartment-landing-demo) | Bilingual landing page with gallery, seasonal prices and an inquiry form with price estimate | React, Vite, react-intl |
 | [CV & portfolio template](https://github.com/Danilo3110/cv-portfolio-template) | Online CV driven by one content file; the same page prints as a one-page A4 CV | React, Vite, SCSS |
-| [Monthly Budget](https://danilo3110.github.io/monthly-budget/) ([code](https://github.com/Danilo3110/monthly-budget)) | Personal monthly budget PWA for iPhone; data stays on the device | HTML, JavaScript, Chart.js |
 
 ## Professional work
 
